@@ -18,7 +18,7 @@ from review_cream_liveness import parity
 
 
 ROOT = Path(__file__).resolve().parents[1]
-BEFORE = ROOT / ".local" / "group-motion-20261011" / "before-spawn-shapes"
+BEFORE = ROOT / "tests" / "review-baselines" / "pre-spawn-shapes"
 
 GPU = r"""async options => {
   const root=document.getElementById('cream-effects'),revision=root.dataset.revision;

@@ -2,6 +2,23 @@
 
 > Newest at top.
 
+## 2026-12-18 - Public recovery without pretending private originals are backed up
+
+- The owner plans local checkout removal and requests a minimal public-safe
+  backup, then explicitly declines downloading or cloning for validation.
+- Main71b605b already contains authoring source, prepared assets, experiments,
+  exports and four context files. The useful new preservation is six historical
+  cream source fixtures required by tests but previously read from ignored paths.
+- Published-candidate consumers now use tests/review-baselines;205Node cases
+  pass before/after, and the existing builder creates1246files into a separate
+  output. No website runtime or generated site file changed.
+- A17.6KB consolidated public context plus discoverable resume guide records
+  decisions, corrections, evidence limits and missing originals. Detailed private
+  audit evidence stays outside the checkout. Private media, unreviewed history
+  and a linked-worktree dependency still block whole-folder deletion clearance.
+- No deletion, cold restore, credential recovery or private-original upload.
+  Publication is pending the exact normal push; no success claim from preparation.
+
 ## 2026-10-11 16:42 - Default phone tilt completed live
 
 - d5426bec9208834d8e9bd779ebca7d2b1d6095be/Pages38134100596/79f160338f1a.

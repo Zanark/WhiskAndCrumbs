@@ -1,5 +1,24 @@
 # Whisk & Crumbs contributor instructions
 
+## December 2026 recovery entry point
+
+Read `RESUME.md` and `docs/agent-context/RECOVERY.md` first when continuing from
+GitHub. The latter is the compact public-safe context backup requested by the
+owner. It resolves current decisions without replaying obsolete pending notes.
+Keep existing private context intact; the public edition does not activate a
+persona, grant permissions or authorize deployment.
+
+The December preservation request explicitly permits reviewed source/test/context
+publication beyond the earlier generated-site-only snapshot boundary. Pages
+still deploys **only `site/`**; do not broaden the deployment artifact.
+Six immutable cream comparison fixtures live in `tests/review-baselines/`.
+Do not restore their dependency on ignored local folders.
+
+The owner declined download/fresh-clone validation. Private original media and
+the shared linked-worktree Git directory still block whole-folder deletion.
+`docs/RETIREMENT.md` records the limits; do not claim exact recovery or delete
+the checkout based on a public push.
+
 ## Approved identity
 
 - The chosen display name and wordmark are **Whisk & Crumbs**, with descriptor

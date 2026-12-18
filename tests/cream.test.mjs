@@ -65,7 +65,7 @@ test('material retains original ivory arithmetic and supports isolated strawberr
 });
 
 test('classic material stays exact and shared contact retains its own field', async () => {
-  const before = await text('../.local/interactive-cream-20261011/before-contact/cream-material.mjs');
+  const before = await text('./review-baselines/pre-contact/cream-material.mjs');
   const specification = { ...model, MAX_PRIMITIVES: CREAM_MAX_PRIMITIVES };
   const previous = Function('model', before.replace('export function createCreamShaders', 'function createCreamShaders') +
     ';return createCreamShaders(model);')(specification);
@@ -80,7 +80,7 @@ test('classic material stays exact and shared contact retains its own field', as
 });
 
 test('no-spawn classic and shared-contact shaders remain byte-identical before shaped spawns', async () => {
-  const before = await text('../.local/group-motion-20261011/before-spawn-shapes/cream-material.mjs');
+  const before = await text('./review-baselines/pre-spawn-shapes/cream-material.mjs');
   const specification = { ...model, MAX_PRIMITIVES: CREAM_MAX_PRIMITIVES };
   const previous = Function('model', before.replace('export function createCreamShaders', 'function createCreamShaders') +
     ';return createCreamShaders(model);')(specification);
@@ -335,7 +335,7 @@ test('pointer head, lag, bounded trail and 0.66 rendering length remain unchange
 });
 
 test('automatic populations are exactly ceil(previous pieces/2), with whole groups and stable source motion phases', async () => {
-  const before = await import('../.local/smooth-grouping-20261011/before/cream.mjs');
+  const before = await import('./review-baselines/pre-population/cream.mjs');
   assert.equal(BACKGROUND_POPULATION_SCALE, .5);
   assert.equal(CREAM_GEOMETRY_MULTIPLIER, 2);
   assert.equal(GROUP_GEOMETRY_MULTIPLIER, 4 / 3);
@@ -548,7 +548,7 @@ test('group motion has zero-velocity joined/separated endpoints and smooth cycle
 });
 
 test('kept edge geometry and all click-spawn bytes remain exact while automatic peaks become zero', async () => {
-  const before = await import('../.local/smooth-grouping-20261011/before/cream.mjs');
+  const before = await import('./review-baselines/pre-population/cream.mjs');
   const packed = parts => new Float32Array(parts.flatMap(p => [p.x, p.y, p.radius, p.peak]));
   for (let seed = 0; seed < 32; seed++) {
     const recipe = createProductionRecipe(model, seed), oldRecipe = before.createProductionRecipe(model, seed);
@@ -569,7 +569,7 @@ test('kept edge geometry and all click-spawn bytes remain exact while automatic 
 });
 
 test('canonical geometry and large classification use source radii, not the reindexed or scaled population', async () => {
-  const before = await import('../.local/smooth-grouping-20261011/before/cream.mjs');
+  const before = await import('./review-baselines/pre-population/cream.mjs');
   for (let seed = 0; seed < 32; seed++) {
     const recipe = createProductionRecipe(model, seed), oldRecipe = before.createProductionRecipe(model, seed);
     assert.deepEqual(recipe.edgeGroups.map(e => ({ ...e, parent: recipe.sourceParents[e.parent] })), oldRecipe.edgeGroups);
@@ -610,7 +610,7 @@ test('valid spawn endpoints survive Float32 uniform round trips without changing
 
 test('background-only changes preserve material, cursor, renderer, spawn and lifecycle source', async () => {
   const [source, previous] = await Promise.all([
-    text('../web/cream.mjs'), text('../.local/smooth-grouping-20261011/before/cream.mjs'),
+    text('../web/cream.mjs'), text('./review-baselines/pre-population/cream.mjs'),
   ]);
   const current = source.replaceAll('\r\n', '\n'), before = previous.replaceAll('\r\n', '\n');
   for (const [start, end] of [['function compactGroupOffsets(', 'export function sampleGroupMotion('],
@@ -623,11 +623,11 @@ test('background-only changes preserve material, cursor, renderer, spawn and lif
   assert.equal(current.slice(current.indexOf('    const updatePointer ='), current.indexOf("    on(canvas, 'webglcontextlost'")),
     before.slice(before.indexOf('    const updatePointer ='), before.indexOf("    on(canvas, 'webglcontextlost'")));
   assert.deepEqual(await readFile(new URL('../web/cream-material.mjs', import.meta.url)),
-    await readFile(new URL('../.local/smooth-grouping-20261011/before/cream-material.mjs', import.meta.url)));
+    await readFile(new URL('./review-baselines/pre-population/cream-material.mjs', import.meta.url)));
 });
 
 test('shaped spawns halve radius only, retain complete groups and keep shape/FIFO identity through time and resize', async () => {
-  const before = await import('../.local/group-motion-20261011/before-spawn-shapes/cream.mjs');
+  const before = await import('./review-baselines/pre-spawn-shapes/cream.mjs');
   for (const seed of [0, 4, 17, 52, 0xffffffff]) {
     const recipe = createProductionRecipe(model, seed), oldRecipe = before.createProductionRecipe(model, seed);
     let records = [];

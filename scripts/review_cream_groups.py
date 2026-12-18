@@ -223,7 +223,7 @@ def run(url, output, actual_only=False):
     output.mkdir(parents=True, exist_ok=True)
     destination = output / "review.json"
     assert not destination.exists()
-    before = (ROOT / ".local" / "group-motion-20261011" / "before" / "cream.mjs").read_bytes()
+    before = (ROOT / "tests" / "review-baselines" / "pre-groups" / "cream.mjs").read_bytes()
     report = {"url": url, "passed": False, "image_tool_views": 0, "visual_approval": False,
               "mode": "actual-only" if actual_only else "exhaustive",
               "before_controller_sha256": hashlib.sha256(before).hexdigest(), "viewports": [], "actual_cycle": []}

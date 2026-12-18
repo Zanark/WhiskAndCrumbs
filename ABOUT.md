@@ -1,5 +1,8 @@
 # About Whisk & Crumbs
 
+Developer continuity: [resume guide](RESUME.md) and
+[consolidated public context backup](docs/agent-context/RECOVERY.md).
+
 This page preserves the written project overview moved from the image-only README.
 
 **Home-baked vegetarian cakes.**

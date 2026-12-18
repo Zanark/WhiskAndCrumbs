@@ -17,7 +17,7 @@ from review_cream_liveness import parity
 
 
 ROOT = Path(__file__).resolve().parents[1]
-BEFORE = ROOT / ".local" / "smooth-grouping-20261011" / "before"
+BEFORE = ROOT / "tests" / "review-baselines" / "pre-population"
 VIEWPORTS = [(320, 568), (390, 844), (667, 375), (768, 1024), (1024, 768), (1440, 1000), (1920, 1080)]
 
 PROBE = r"""async options => {

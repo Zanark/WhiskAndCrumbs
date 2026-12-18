@@ -13,3 +13,7 @@ __pycache__/
 cookies*.txt
 cookies*.json
 session-*
+
+# New local social/inbox state is never part of the public recovery edition.
+.agent-context/social/
+.agent-context/inbox/

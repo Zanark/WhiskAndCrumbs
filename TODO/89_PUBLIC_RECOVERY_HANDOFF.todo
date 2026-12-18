@@ -1,0 +1,42 @@
+# Public recovery handoff before checkout retirement
+
+Status: IN-PROGRESS
+Milestone: M84 Compact source continuity with explicit preservation limits
+Dependencies: 88_DEFAULT_PHONE_TILT.todo
+GitHub issue: Not created; the current API account reports no repository write permission.
+GitHub Project: Not created or modified; no authorized writable project is established.
+
+## Purpose
+
+Preserve public-safe material needed to continue development after local removal,
+including one compact context backup. The owner explicitly declines downloading
+or creating a clone for validation. No deletion or private-media publication is implied.
+
+## Tasks
+
+- [x] Inventory hidden/ignored physical entries and Git-only/shared-worktree boundaries.
+- [x] Confirm source/assets/context already exist in remote main baseline71b605b.
+- [x] Preserve six ignored owned source baselines and redirect their test/reviewer consumers.
+- [x] Author public-safe consolidated context, standard entry files and resume guidance.
+- [x] Run existing local Node tests and a separate-output build.
+- [ ] Push the exact reviewed allowlist and verify remote commit identity.
+- [ ] Resolve required private-original and linked-worktree recovery before any deletion.
+
+## Acceptance criteria
+
+- No private originals, secrets, raw session/inbox data or unreviewed archive are newly published.
+- Root README keeps its six-image format; site output/deployment remains unchanged.
+- Public context states decisions, reasons, failures, next steps and material omissions.
+- No cold-restore or exact-whole-folder recovery claim when validation is declined.
+
+## Completion evidence
+
+- Metadata inventory:35,053entries,32,089files,zero enumeration errors/link boundaries.
+- Existing local build:1,246publicfiles. Node suite:205passed before and after fixture relocation.
+- New owned fixtures:6files,191,137source bytes before Git line-ending normalization.
+- Public handoff:`docs/agent-context/RECOVERY.md`; recovery boundary:`docs/RETIREMENT.md`.
+- Five unreachable blobs and a linked worktree remain outside complete recovery proof.
+
+## Completion log
+
+- 2026-12-18 - Reviewed source continuity prepared; no deletion and no validation clone.

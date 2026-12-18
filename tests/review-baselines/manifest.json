@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "policy": "Immutable owned source references. Hashes normalize only CRLF to LF. No private source media included.",
+  "files": [
+    {
+      "path": "pre-contact/cream-material.mjs",
+      "lf_bytes": 5979,
+      "sha256_lf": "b5aef629958116f50edaa01d25fb6c0e3023d449c015359403589aa61fbd86d4"
+    },
+    {
+      "path": "pre-groups/cream.mjs",
+      "lf_bytes": 47277,
+      "sha256_lf": "149cf6978530cbc33be6009a51f3744ada1e8127e881e4211a42e96554d24990"
+    },
+    {
+      "path": "pre-spawn-shapes/cream.mjs",
+      "lf_bytes": 54638,
+      "sha256_lf": "330ab06438e7ab505e114cc33f44eddf2e6123c726aa3cac6f07e6f40aad0b38"
+    },
+    {
+      "path": "pre-spawn-shapes/cream-material.mjs",
+      "lf_bytes": 9652,
+      "sha256_lf": "5c22077ed4a22fb30a73b69e7a1efc75a8a73fab7681296d110e9a3b38d0453c"
+    },
+    {
+      "path": "pre-population/cream.mjs",
+      "lf_bytes": 58864,
+      "sha256_lf": "9a73a1c567a522ef82f53f1cd31c264ba75e64e1463aa674da67b4808b086530"
+    },
+    {
+      "path": "pre-population/cream-material.mjs",
+      "lf_bytes": 11272,
+      "sha256_lf": "72262d5c6c876f3f20db63f697a1d90097dc43396b3c147e6884cd5e07d0b324"
+    }
+  ]
+}

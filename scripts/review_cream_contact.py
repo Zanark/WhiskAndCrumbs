@@ -19,7 +19,7 @@ from review_cream_effect import direct_url, new_context, snapshot, stopped, wait
 from review_cream_liveness import parity
 
 ROOT = Path(__file__).resolve().parents[1]
-BEFORE = ROOT / ".local" / "interactive-cream-20261011" / "before-contact" / "cream-material.mjs"
+BEFORE = ROOT / "tests" / "review-baselines" / "pre-contact" / "cream-material.mjs"
 
 HOLD = r"""(() => {
   const raf=window.requestAnimationFrame.bind(window),interval=window.setInterval.bind(window);
