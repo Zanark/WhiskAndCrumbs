@@ -1,17 +1,31 @@
 # Whisk & Crumbs state
 
-> **Last updated:** 2026-12-18 (Asia/Kolkata) - Public recovery audit in progress; deletion not cleared.
-> **Last context offload:** 2026-12-18T20:56:05+05:30
+> **Last updated:** 2026-12-18 (Asia/Kolkata) - Public recovery pushed; private local archive verified, cold restore declined.
+> **Last context offload:** 2026-12-18T21:52:04+05:30
 
 ## Current focus
 
 December18 retirement request supersedes the older "no work remains" statements.
-PUBLICATION BLOCKED: normal push of local6f2d391 returned GitHub403: the
-authenticated account has no write access to Zanark/WhiskAndCrumbs.
-Do not retry through alternate credentials/tools or claim the new handoff is remote.
-Remote baseline remains71b605b. The recovery supplement and outside-checkout
-patch are local preparation only. Whole-folder deletion remains unsafe.
-Blocked-publication offload ep_1879 was saved and read back.
+PUBLICATION SUCCEEDED after the owner's explicit21:27 instruction to use the
+development manual credential runner. It authenticated asZanark with push access;
+the prepared6f2d391/4ff759a commits reached remote main4ff759a, independently
+confirmed with Git ref and GitHub ref metadata. No token was viewed, printed,
+copied, committed or persisted in global authentication.
+The earlier403 remains history; the new explicit authority resolved its blocker.
+Original commit attribution was preserved rather than rewriting pushed history.
+
+The owner then reiterated that the folder will be removed and requested backup.
+A separate access-restricted LOCAL archive outside this checkout now contains
+31,292regularworkingfiles plus5unreachableGitobjects, deduplicated to16,538payloads.
+Everypayload was readback andSHA-256verified.8,783,252,874logicalbytes compress
+to3,938,102,736bytes. Snapshot is source4ff759a; final public handoff updates
+follow it onGitHub. This is NOT an off-machine/private-GitHub backup.
+No clone, download or extraction restore was performed, as the owner instructed.
+No repository deletion is performed or certified. Public clone alone still omits
+private originals; retain the external archive. The linked worktree was clean
+when inspected but remains coupled to this checkout's commonGitdirectory.
+RawGitconfig/hooks/credentials, NTFSmetadata and nativechatstate are not restored.
+Current backup/publication offload ep_1883 was saved and read back.
 The owner authorizes a compact public-safe source/context preservation push but
 explicitly declines downloading or creating a validation clone. Do not delete
 anything or claim cold-restore qualification. Current main before this work is
@@ -20,14 +34,15 @@ assets, experiments and these historical context files.
 Required cream regression baselines still live only in ignored local paths.
 Preserve reviewed source fixtures and a consolidated public handoff under
 docs/agent-context without uploading raw account media, references or credentials.
-Private originals and a linked worktree prevent whole-folder deletion clearance.
+Private original recovery now has a verified local payload route, but the
+unperformed restore and linked worktree still prevent unconditional deletion clearance.
 The public handoff must distinguish source continuation from lossless archival
 recovery and native chat/session resumption.
 The December hydration/offload was saved and read as ep_1876. The compact backup
 is docs/agent-context/RECOVERY.md. Existing local205Nodecases and a1246-file build
 passed; relocated tracked fixture consumers also pass205cases. No cold clone
-was created. A future normal push requires independently granted repository
-write access; this task did not alter authentication or permissions.
+was created. Public changes were pushed using the newly authorized runner; shared
+authentication and repository permissions were not changed.
 
 ## October completion history
 

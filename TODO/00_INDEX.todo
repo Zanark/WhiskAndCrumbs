@@ -11,8 +11,9 @@ single TODO.md. This follows the user's designated ClipFarm\TODO convention.
 
 ## Current state
 
--89BLOCKED: compact public recovery handoff and tracked regression baselines
-  committed locally; normal push denied403. The new supplement is not on GitHub.
+-89PUBLIC PUSH COMPLETE; private payloads archived outside checkout and readback
+  verified. Earlier403 resolved by explicitly authorizedZanark runner. Restore/
+  whole-folder deletion readiness remains unqualified; no clone/download performed.
   No clone/download validation by owner instruction; private originals/shared Git
   worktree prevent whole-folder deletion clearance. See89_PUBLIC_RECOVERY_HANDOFF.todo.
 -88DONEPUBLIC:d5426bec/Pages38134100596/79f160338f1a.

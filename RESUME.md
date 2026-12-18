@@ -64,3 +64,12 @@ absence is a real limitation, not permission to fabricate or skip results silent
 This handoff does not restore credentials, tool grants, native session identity
 or private original files. The owner explicitly declined a fresh-clone/download
 restore drill. No repository folder has been deleted or certified safe to delete.
+Private originals and ignored historical working files were separately archived
+outside the checkout with complete payload hash readback. Keep that local archive;
+it is not in GitHub and must be restored separately when original media is needed.
+Public source publication succeeded after the owner's explicit credential-runner
+authorization. `docs/RETIREMENT.md` distinguishes that success from untested recovery.
+
+The compact handoff is not a full technical-book or rendered development-journal
+edition. Existing project guides and the consolidated causal journal are retained;
+no new PDF/book generation was performed for this publication-only task.

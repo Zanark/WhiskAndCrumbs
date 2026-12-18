@@ -2,6 +2,28 @@
 
 > Newest at top.
 
+## 2026-12-18 - The authorized account publishes the handoff; originals stay private
+
+The first push had failed because the ambient account could not write this
+repository. At21:27the owner explicitly selected the development manual's
+credential runner. The runner verifiedZanark and repository push permission,
+then published the already-reviewed commits. Remote main4ff759a was read back;
+no credential was exposed and no previous commit attribution was rewritten.
+
+The owner's reminder that the folder would be removed made a source-only push
+insufficient. Instead of leaking account exports or original photographs to
+publicGit, a protected local destination outside the checkout received a
+deduplicated archive of31,292workingfiles and5unreachableGitobjects.
+All16,538unique payloads were decompressed/read andSHA-256verified. The archive
+is3,938,102,736bytes rather than8,783,252,874logicalsourcebytes.
+
+This changes the conclusion from "publication denied" to "public handoff
+published and private payloads locally preserved." It still does not establish
+clone-only recovery, an off-machine backup or native session restoration.
+The owner declined a download/clone drill; extraction was not performed.
+The clean linked worktree still requires deliberate Git reassociation if the
+original common directory is removed. Nothing was deleted.
+
 ## 2026-12-18 - Public recovery without pretending private originals are backed up
 
 - The owner plans local checkout removal and requests a minimal public-safe

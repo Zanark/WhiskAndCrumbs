@@ -186,9 +186,21 @@ snapshots are promoted to `tests/review-baselines/`; consumers are redirected
 without changing runtime output. Private originals/reference media and the
 linked-worktree administration remain separate deletion blockers.
 
-The supplement was committed locally as `6f2d391`, but its normal GitHub push
-returned403 for lack of write access. It is not published. No alternate credentials,
-permission change or second transmission route was attempted.
+The supplement was committed locally as `6f2d391`, but its first GitHub push
+returned403 for lack of write access. It was not published at that point; no
+alternate credentials or permission changes were attempted without new authority.
+
+**Later December18 correction:** at21:27the owner explicitly selected the development
+manual's credential runner. It authenticated asZanark with repository write access,
+and the prepared6f2d391/4ff759a commits were pushed. Remote4ff759a was independently
+confirmed. No secret was printed or copied, no global authentication changed,
+and existing commit attribution was not rewritten.
+
+The owner's further backup instruction also authorized preserving local-only
+material outside the checkout. A protected local content-deduplicated archive
+now preserves31,292workingfiles and5unreachableGitobject payloads. All16,538unique
+payloads were readback andSHA-256verified. The3.94GB archive stays private and
+local; it is not a GitHub artifact or an executed cold restore.
 
 ### October 11: preserve constraints rather than accumulating visual changes
 
@@ -261,10 +273,16 @@ equivalent to all original inputs.
   recipe for every ignored intermediate has been exercised.
 - A linked Git worktree depends on this checkout's common Git directory.
   Five unreachable Git blobs were found; their recovery/ownership is unresolved.
-- No independent protected backup of the required private originals is established.
-  No private data is encrypted into a public payload to evade this boundary.
+- Private originals now have an access-restricted local archive outside the deletion
+  scope, with payload readback verification. There is no off-machine/private-remote
+  backup or executed extraction test. No private data is encoded into public Git.
 - A Git push proves neither recovery of missing originals nor native chat resume.
-  The owner declined the cold-restore drill, not the losses listed above.
+  The owner declined the cold-restore drill, not loss of the private archive.
+
+Keep the supplied external archive and receipt. Clone-only continuation covers
+public source and prepared assets; full historical/source-photo work additionally
+needs that private archive. The clean linked worktree must be deliberately
+reassociated or recreated if its original common Git directory is removed.
 
 ## Resume instructions
 

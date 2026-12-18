@@ -1,10 +1,10 @@
 # Public recovery handoff before checkout retirement
 
-Status: BLOCKED
+Status: BLOCKED (restore/deletion readiness only; public publication and local backup complete)
 Milestone: M84 Compact source continuity with explicit preservation limits
 Dependencies: 88_DEFAULT_PHONE_TILT.todo
-GitHub issue: Not created; the current API account reports no repository write permission.
-GitHub Project: Not created or modified; no authorized writable project is established.
+GitHub issue: Not created; this preservation follow-up did not adopt a tracking synchronizer.
+GitHub Project: No repository tracking configuration was adopted or changed.
 
 ## Purpose
 
@@ -19,8 +19,10 @@ or creating a clone for validation. No deletion or private-media publication is 
 - [x] Preserve six ignored owned source baselines and redirect their test/reviewer consumers.
 - [x] Author public-safe consolidated context, standard entry files and resume guidance.
 - [x] Run existing local Node tests and a separate-output build.
-- [ ] Push the exact reviewed allowlist and verify remote commit identity.
-- [ ] Resolve required private-original and linked-worktree recovery before any deletion.
+- [x] Push the exact reviewed allowlist and verify remote commit identity.
+- [x] Preserve private working files and unreachable objects in an access-restricted outside-checkout archive.
+- [x] Read back every unique archive payload and verify its SHA-256.
+- [ ] Qualify restoration and linked-worktree reassociation before any unconditional deletion clearance.
 
 ## Acceptance criteria
 
@@ -36,6 +38,10 @@ or creating a clone for validation. No deletion or private-media publication is 
 - New owned fixtures:6files,191,137source bytes before Git line-ending normalization.
 - Public handoff:`docs/agent-context/RECOVERY.md`; recovery boundary:`docs/RETIREMENT.md`.
 - Five unreachable blobs and a linked worktree remain outside complete recovery proof.
+- The five unreachable payloads and31,292workingfiles are preserved locally:
+  16,538unique payloads,3,938,102,736archivebytes; all payload hashes verified.
+- The private archive is local only, not publicly uploaded. Clone-only recovery
+  and native-session resumption are not claimed. No source files were deleted.
 
 ## Completion log
 
@@ -43,3 +49,9 @@ or creating a clone for validation. No deletion or private-media publication is 
 - 2026-12-18 - Local commit6f2d391 prepared. Normal push returned403 because the
   current account has no repository write access. Remote publication is blocked,
   independently of the private-original and linked-worktree preservation gaps.
+- 2026-12-18 - Ownerexplicitlyauthorizedthemanualcredentialrunner. VerifiedZanark
+  push access;6f2d391/4ff759a successfully pushed andremote4ff759a confirmed.
+  Existing attribution retained; no secret printed and no global auth changed.
+- 2026-12-18 - Owner reiteratedbackupbeforefolderremoval. Deduplicated local
+  archive created outsidecheckout and fully readback verified. Cold extraction/
+  remote-only drill not performed by owner instruction; linkedworktree clean.
