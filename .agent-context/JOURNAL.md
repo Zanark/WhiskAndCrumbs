@@ -17,7 +17,9 @@
   audit evidence stays outside the checkout. Private media, unreviewed history
   and a linked-worktree dependency still block whole-folder deletion clearance.
 - No deletion, cold restore, credential recovery or private-original upload.
-  Publication is pending the exact normal push; no success claim from preparation.
+- Local preservation commit6f2d391 was created; its normal origin/main push
+  returned403 for lack of repository write permission. No alternate authentication
+  or upload route was attempted. The new supplement is not published.
 
 ## 2026-10-11 16:42 - Default phone tilt completed live
 

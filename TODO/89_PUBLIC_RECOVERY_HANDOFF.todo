@@ -1,6 +1,6 @@
 # Public recovery handoff before checkout retirement
 
-Status: IN-PROGRESS
+Status: BLOCKED
 Milestone: M84 Compact source continuity with explicit preservation limits
 Dependencies: 88_DEFAULT_PHONE_TILT.todo
 GitHub issue: Not created; the current API account reports no repository write permission.
@@ -40,3 +40,6 @@ or creating a clone for validation. No deletion or private-media publication is 
 ## Completion log
 
 - 2026-12-18 - Reviewed source continuity prepared; no deletion and no validation clone.
+- 2026-12-18 - Local commit6f2d391 prepared. Normal push returned403 because the
+  current account has no repository write access. Remote publication is blocked,
+  independently of the private-original and linked-worktree preservation gaps.

@@ -1,9 +1,14 @@
 # Checkout preservation status
 
-**Status: source handoff prepared; whole-checkout retirement blocked.**
+**Status: source handoff committed locally; publication and retirement blocked.**
 Audit date: 18 December 2026. Public destination: `Zanark/WhiskAndCrumbs`, `main`.
 The owner permits public-safe publication but explicitly declines downloading
 or creating a clone for validation. No deletion is performed.
+
+The normal push of preservation commit `6f2d391` failed with GitHub403 because
+the current account lacks write access. The new supplement is not in remote main.
+No alternate authentication route was used. Publication requires repository
+write access; this is separate from the unresolved private-original recovery.
 
 ## Preserved scope
 

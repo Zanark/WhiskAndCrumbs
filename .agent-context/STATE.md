@@ -1,11 +1,17 @@
 # Whisk & Crumbs state
 
 > **Last updated:** 2026-12-18 (Asia/Kolkata) - Public recovery audit in progress; deletion not cleared.
-> **Last context offload:** 2026-12-18T20:53:39+05:30
+> **Last context offload:** 2026-12-18T20:56:05+05:30
 
 ## Current focus
 
 December18 retirement request supersedes the older "no work remains" statements.
+PUBLICATION BLOCKED: normal push of local6f2d391 returned GitHub403: the
+authenticated account has no write access to Zanark/WhiskAndCrumbs.
+Do not retry through alternate credentials/tools or claim the new handoff is remote.
+Remote baseline remains71b605b. The recovery supplement and outside-checkout
+patch are local preparation only. Whole-folder deletion remains unsafe.
+Blocked-publication offload ep_1879 was saved and read back.
 The owner authorizes a compact public-safe source/context preservation push but
 explicitly declines downloading or creating a validation clone. Do not delete
 anything or claim cold-restore qualification. Current main before this work is
@@ -20,7 +26,8 @@ recovery and native chat/session resumption.
 The December hydration/offload was saved and read as ep_1876. The compact backup
 is docs/agent-context/RECOVERY.md. Existing local205Nodecases and a1246-file build
 passed; relocated tracked fixture consumers also pass205cases. No cold clone
-was created. Remote publication remains pending until normal push succeeds.
+was created. A future normal push requires independently granted repository
+write access; this task did not alter authentication or permissions.
 
 ## October completion history
 

@@ -186,6 +186,10 @@ snapshots are promoted to `tests/review-baselines/`; consumers are redirected
 without changing runtime output. Private originals/reference media and the
 linked-worktree administration remain separate deletion blockers.
 
+The supplement was committed locally as `6f2d391`, but its normal GitHub push
+returned403 for lack of write access. It is not published. No alternate credentials,
+permission change or second transmission route was attempted.
+
 ### October 11: preserve constraints rather than accumulating visual changes
 
 The owner first requests larger cream and a longer trail, then corrects 3x to
